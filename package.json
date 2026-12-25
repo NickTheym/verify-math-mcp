@@ -1,0 +1,49 @@
+{
+  "name": "verify-math-mcp",
+  "version": "0.1.0",
+  "description": "Making a proof, checking it twice — zero-dependency deterministic verification toolkit & MCP server for expressions, equational proofs, ROPE tolerances, and chemical stoichiometry.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "vendor/",
+    "data/compact-lemmas.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "verify-math": "./src/cli.js",
+    "verify-math-mcp": "./src/mcp-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build:lemmas": "node ./scripts/build-lemmas.mjs",
+    "test": "node ./test/run.mjs",
+    "demo": "node ./src/cli.js demo",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "mcp",
+    "verification",
+    "llm-guardrails",
+    "equational-logic",
+    "stoichiometry",
+    "rope",
+    "zero-dependency"
+  ],
+  "author": "Larry Nicholas Olsen (NickTheym) <373424554+NickTheym@users.noreply.github.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NickTheym/verify-math-mcp.git"
+  },
+  "homepage": "https://github.com/NickTheym/verify-math-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/NickTheym/verify-math-mcp/issues"
+  },
+  "license": "MIT"
+}
